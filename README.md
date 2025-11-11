@@ -6,9 +6,6 @@ The model runs on the server side and accepts requests from clients.
 
 Facial recognition is based on Facenet model.
 
-Team members:
-**[Susanta Biswas](https://github.com/susantabiswas)** and **[Aditya Singh](https://github.com/adibyte95)**
-
 For running:
 1. first run
 python keras_server.py
